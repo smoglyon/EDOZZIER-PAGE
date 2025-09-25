@@ -1,0 +1,278 @@
+/* Reset & Fonts */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #0c0c2c;
+  color: #ffffff;
+  text-align: center;
+  padding: 0 20px;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 40px;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+/* Nav links */
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 25px;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+/* Hero Section */
+.hero {
+  margin-top: 100px;
+}
+
+.subheading {
+  color: #f0b429;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.tagline {
+  margin-top: 25px;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #ccc;
+}
+
+/* CTA Button */
+.cta-button {
+  display: inline-block;
+  margin-top: 40px;
+  background-color: #f0b429;
+  color: #000;
+  padding: 15px 30px;
+  font-weight: bold;
+  font-size: 16px;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #e0a500;
+}
+/* About Section */
+.about-section {
+  background-color: #fff;
+  color: #000;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.about-section .quote {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1d0066;
+  margin-bottom: 30px;
+}
+
+.about-description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.learn-more-link {
+  font-size: 1.1rem;
+  color: #1d0066;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.learn-more-link:hover {
+  color: #3a00b3;
+}
+/* Features Section */
+.features-section {
+  background-color: #fff;
+  padding: 80px 40px;
+  color: #000;
+  text-align: center;
+}
+
+.features-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 50px;
+}
+
+.features-text {
+  flex: 1;
+  min-width: 300px;
+  text-align: left;
+}
+
+.features-text h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0c0c2c;
+  margin-bottom: 30px;
+}
+
+.features-image {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 20px;
+}
+
+.features-list {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.feature-column {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.feature-column li {
+  position: relative;
+  padding-left: 30px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #0c0c2c;
+}
+
+.feature-column li::before {
+  content: '✔';
+  position: absolute;
+  left: 0;
+  color: #f0b429;
+  font-weight: bold;
+}
+
+/* CTA Button */
+.features-button {
+  align-self: flex-start;
+  padding: 12px 24px;
+  background-color: #0c0c2c;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 50px;
+  transition: background-color 0.3s ease;
+}
+
+.features-button:hover {
+  background-color: #1d1d4a;
+}
+/* Section and container styling */
+.education-section {
+  padding: 4rem 1rem;
+  background-color: #ffffff;
+  color: #1a202c;
+  font-family: Arial, sans-serif;
+}
+
+.education-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  gap: 3rem;
+}
+
+@media (min-width: 768px) {
+  .education-container {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+/* Left text block */
+.education-text h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.education-text p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #4a5568;
+}
+
+/* Right block layout */
+.education-content {
+  display: grid;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .education-content {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Image styling */
+.education-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Right text block */
+.education-description h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 0.75rem;
+  color: #1a202c;
+}
+
+.education-description p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #4a5568;
+  margin-bottom: 1rem;
+}
+
+.education-description a {
+  color: #4f46e5;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.education-description a:hover {
+  text-decoration: underline;
+}
+
